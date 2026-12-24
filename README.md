@@ -2,6 +2,10 @@
 
 Printable study references for Calculus II (MAT-141), designed to help students recognize integration patterns, select appropriate techniques, and verify answers.
 
+link to conversation: https://chatgpt.com/share/6b2d7eb6-6ea0-83ea-bf96-6f1b7f811f1d
+
+dev link: https://chatgpt.com/g/g-p-6afbc6dcbbc881918a68c5524cdbca0a-mat141-calculus-2/c/6b1ec722-cdf8-83e9-81d1-42c77bad2688
+
 ## Documents
 
 | Document | Description |
